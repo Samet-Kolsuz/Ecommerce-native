@@ -1,0 +1,11 @@
+const AppRoutes = {
+    HOME: 'HOMESCREEN',
+    DETAILS: 'DETAILSSCREEN',
+    ORDERS: 'ORDERSCREEN',
+    CART: 'CARTSCREEN',
+    PROFILE: 'PROFILESCREEN',
+    FAVORITES: 'FAVORITESSCREEN',
+    TAB: 'TAB',
+};
+
+export default AppRoutes;
